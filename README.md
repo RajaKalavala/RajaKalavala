@@ -21,7 +21,8 @@
 | [**raja-os**](https://github.com/RajaKalavala/raja-os) | My portfolio as an OS: Angular 21 + Nx + Module Federation micro-frontends. Live at [rajakalavala.com](https://rajakalavala.com) |
 | [**medqa-rag-thesis**](https://github.com/RajaKalavala/medqa-rag-thesis) | MS in AI & ML thesis (LJMU, 2026): a systematic comparison of four RAG architectures for medical question answering |
 | [**react-native-template**](https://github.com/RajaKalavala/react-native-template) | Production starter for Expo Router apps |
-| [**RAG_Insurance**](https://github.com/RajaKalavala/RAG_Insurance) | Retrieval-augmented assistant for insurance policy documents |
+| [**HelpMateAI**](https://github.com/RajaKalavala/HelpMateAI) | RAG search over long insurance documents: chunking, embeddings, re-ranking, LLM answers |
+| [**career-navigator-bot**](https://github.com/RajaKalavala/career-navigator-bot) | Career guidance chatbot: GPT-4 function calling + Streamlit |
 
 ### Now building
 - **AgenticOS** (name TBD): an open-source agentic OS that grills your ideas, kills the bad ones and learns how you think. Runs in your own Claude Code or Codex.
